@@ -3,6 +3,12 @@
 postgresql bağlantısı yapılır.
 
 mevcut sürüm bağımlılıkları python3.7 kullandığı için [pyenv](https://github.com/pyenv/pyenv-installer) ile python3.7 kurulur.
+* `apt install libjpeg-dev libpq-dev libssl-dev`
+* `env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.7.13`
+* `pyenv global system 3.7.13`
+* `python3.7 -m venv venv`
+* `source venv/bin/activate`
+* `pip install -r requirements.txt`
 
 super user oluşturulur. 
 `python manage.py createsuperuser`
