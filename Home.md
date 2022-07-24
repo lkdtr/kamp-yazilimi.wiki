@@ -1,3 +1,3 @@
 Merhaba,
 
-Bu dökümanda Akademik Bilişim Konferansı Öncesi kurs/Kamp kayıt ve izleme araçları'nın nasıl kullanılacağı belirtilmiştir.
+Bu dökümanda Mustafa Akgül Özgür Yazılım Kampı öncesi kurs/Kamp kayıt ve izleme araçları'nın nasıl kullanılacağı belirtilmiştir.
