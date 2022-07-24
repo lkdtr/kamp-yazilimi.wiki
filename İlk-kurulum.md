@@ -20,3 +20,4 @@ proje çalışıtırılır
 
 geliştirme aşamasında çalıştırmak için
 `python manage.py runserver --insecure`
+
