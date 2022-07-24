@@ -11,6 +11,7 @@ statik dosyalar oluşturulur.
 mevcut versiyon için migration a eklenmemiş tablo düzenlemeleri çalıştırılır
 * `ALTER TABLE mudur_site ADD COLUMN update_accommodation_end_date TIMESTAMPTZ;`
 * `ALTER TABLE mudur_textboxquestions ADD COLUMN is_visible BOOLEAN;`
+* `ALTER TABLE userprofile_accommodation ADD COLUMN is_full BOOLEAN;`
 
 Ülke ve şehir veritabanının içi doldurulur
 `python manage.py cities_light`
