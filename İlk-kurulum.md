@@ -5,5 +5,8 @@ postgresql bağlantısı yapılır.
 super user oluşturulur. 
 `python manage.py createsuperuser`
 
+statik dosyalar oluşturulur.
+`python manage.py collectstatic`
+
 proje çalışıtırılır
 `python manage.py runserver`
