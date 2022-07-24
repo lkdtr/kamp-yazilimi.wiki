@@ -1,7 +1,3 @@
-[kampyazilim.conf.example](https://github.com/lkdtr/kamp-yazilimi/blob/master/kampyazilim.conf.example) /opt/kampyazilim.conf altında kopyalanıp düzenlenir.
-
-postgresql bağlantısı yapılır.
-
 mevcut sürüm bağımlılıkları python3.7 kullandığı için [pyenv](https://github.com/pyenv/pyenv-installer) ile python3.7 kurulur.
 * `apt install libjpeg-dev libpq-dev libssl-dev`
 * `env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.7.13`
@@ -9,6 +5,10 @@ mevcut sürüm bağımlılıkları python3.7 kullandığı için [pyenv](https:/
 * `python3.7 -m venv venv`
 * `source venv/bin/activate`
 * `pip install -r requirements.txt`
+
+[kampyazilim.conf.example](https://github.com/lkdtr/kamp-yazilimi/blob/master/kampyazilim.conf.example) /opt/kampyazilim.conf altında kopyalanıp düzenlenir.
+
+postgresql bağlantısı yapılır.
 
 super user oluşturulur. 
 `python manage.py createsuperuser`
