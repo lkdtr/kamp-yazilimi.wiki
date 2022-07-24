@@ -9,7 +9,9 @@ statik dosyalar oluşturulur.
 `python manage.py collectstatic`
 
 mevcut versiyon için migration a eklenmemiş tablo düzenlemeleri çalıştırılır
+
 `ALTER TABLE mudur_site ADD COLUMN update_accommodation_end_date TIMESTAMPTZ;`
+
 `ALTER TABLE mudur_textboxquestions ADD COLUMN is_visible BOOLEAN;`
 
 proje çalışıtırılır
