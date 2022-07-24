@@ -4,3 +4,6 @@ postgresql bağlantısı yapılır.
 
 super user oluşturulur. 
 `python manage.py createsuperuser`
+
+proje çalışıtırılır
+`python manage.py runserver`
