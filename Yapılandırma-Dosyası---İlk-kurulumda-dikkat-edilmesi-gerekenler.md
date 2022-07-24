@@ -77,7 +77,7 @@ Aşağıdaki örnek içeriklere göre bu şablonlar db'de oluşturulmalı
     <p>
     Merhaba {{user.first_name}} {{user.last_name}},<br><br>
     
-    Akademik Bilişim kayıt sistemine hoşgeldiniz.<br>
+    Mustafa Akgül Özgür Yazılım Kampı kayıt sistemine hoşgeldiniz.<br>
     
     Bu ileti aşağıdaki hesabın başarılı bir şekilde oluştuğunu doğrular.<br><br>
     <b>Kayıt No : {{user.id}}</b><br>
@@ -100,7 +100,7 @@ Aşağıdaki örnek içeriklere göre bu şablonlar db'de oluşturulmalı
     <body>
     Merhaba {{user.first_name}} {{user.last_name}},
     
-    Akademik Bilisim kayit sisteminde hesabınızın parolasını sıfırlamak için aşağıdaki bağlantıyı kullanabilirsiniz.
+    Mustafa Akgül Özgür Yazılım Kampı kayit sisteminde hesabınızın parolasını sıfırlamak için aşağıdaki bağlantıyı kullanabilirsiniz.
     
     {{domain}}/accounts/password/reset/key/{{activation_key}}
     </body>
