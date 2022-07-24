@@ -17,3 +17,6 @@ mevcut versiyon için migration a eklenmemiş tablo düzenlemeleri çalıştır�
 
 proje çalışıtırılır
 `python manage.py runserver`
+
+geliştirme aşamasında çalıştırmak için
+`python manage.py runserver --insecure`
