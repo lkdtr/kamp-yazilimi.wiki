@@ -2,6 +2,8 @@
 
 postgresql bağlantısı yapılır.
 
+mevcut sürüm bağımlılıkları python3.7 kullandığı için [pyenv](https://github.com/pyenv/pyenv-installer) ile python3.7 kurulur.
+
 super user oluşturulur. 
 `python manage.py createsuperuser`
 
