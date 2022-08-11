@@ -4,9 +4,7 @@ Sistemden gönderilen e-postalar: E-mail template'i admin arayüzünden eklenebi
 İşlemlere göre e-postanın içerikleri:
 
 *** 
-send_activation_key 
-***
-(signals.py)
+send_activation_key (signals.py)
 ***
 Merhaba {{user.first_name}} {{user.last_name}},
 
@@ -33,9 +31,9 @@ Akademik Bilisim kayit sisteminde hesabınızın parolasını sıfırlamak için
 subject: {{ site.name }} {{ site.year }} Parola Sıfırlama
 
 *** 
-preference_saved 
+preference_saved (training.tutils.py) 
 *** 
-(training.tutils.py) Merhaba
+Merhaba
 
 Tercihleriniz başarıyla alınmıştır.
 Kurs tercihleriniz:
@@ -47,9 +45,11 @@ Kurs tercihleriniz:
 subject: {{ site.name }} {{ site.year }} - Kurs Tercihi
 
 *** 
-inform_trainers_about_changes 
+inform_trainers_about_changes (training.tutils.py)
 *** 
-(training.tutils.py) to: data['course'].trainer.all().values_list('user__username', flat=True) Merhaba,
+to: data['course'].trainer.all().values_list('user__username', flat=True) 
+
+Merhaba,
 
 {{ changedpref.course.no }} numaralı {{ changedpref.course.name }} kursunuza kabul ettiğiniz {{ changedpref.trainess.user }} kullanıcısı
 {{ approvedpref.preference_order }}. tercihi olan {{ approvedpref.course.name }} kursuna kabul edilmiştir.
@@ -80,11 +80,8 @@ Yapılan değişiklikleri görmek için https://{{ site.url }}/egitim/controlpan
 Subject: {{ site.name }} {{ site.year }} - Güncelleme Bilgilendirmesi
 
 *** 
-notice_for_canceled_prefs 
+notice_for_canceled_prefs (training.views.py)
 *** 
-
-training.views.py
-
 Merhaba,
 
 Aşağıdaki bilgileri verilen katılımcı "Tüm Başvurularımı İptal Et" seçeneği ile tercihlerini iptal etti.
@@ -98,7 +95,6 @@ subject: {{ site.name }} {{ site.year }} - Kurs Tercih İptal Bilgilendirmesi
 *** 
 send_consent_email 
 ***
-
 Merhaba,
 
 {{ approvedpref.preference_order }}. tercihiniz olan {{ approvedpref.course.no }} nolu {{ approvedpref.course.name }}
@@ -109,7 +105,6 @@ subject: {{ site.name }} {{ site.year }} - Kabul Edilen Tercihiniz
 *** 
 not_approved_trainess_after_approval_period_ends 
 ***
-
 Merhaba,
 
 Kurslara kabul dönemi bitmiş olup başvurularınıza kabul edilmediniz ancak kurs başlangıç tarihine kadar kabul edilme şansınız hala devam ediyor.
@@ -123,7 +118,6 @@ subject: {{ site.name }} {{ site.year }} - Tercihleriniz Hakkında
 *** 
 not_approved_trainess_eventstardate 
 ***
-
 Merhaba,
 
 Başvurularınız kabul edilmemiştir. Bir sonraki etkinlikte görüşmek dileğiyle
@@ -131,10 +125,8 @@ Başvurularınız kabul edilmemiştir. Bir sonraki etkinlikte görüşmek dileğ
 subject: {{ site.name }} {{ site.year }} - Tercihleriniz Hakkında
 
 *** 
-notice_for_pref_changes 
+notice_for_pref_changes (training.views.py)
 *** 
-training.views.py
-
 Merhaba,
 
 Aşağıdaki bilgileri verilen katılımcı tercihlerini değiştirdi.
