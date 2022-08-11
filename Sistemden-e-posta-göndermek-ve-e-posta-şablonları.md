@@ -18,10 +18,7 @@ Hesabınız ile ilgili işlemlere devam edebilmek için aşağıdaki linke tıkl
 {{domain}}/accounts/active/done/{{activation_key}}
 
 ***
-send_confirm_subject
-
-{{ site.name }} {{ site.year }}
-
+send_confirm_subject {{ site.name }} {{ site.year }}
 *** 
 send_reset_password_key 
 *** 
