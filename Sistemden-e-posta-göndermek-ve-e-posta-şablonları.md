@@ -19,8 +19,8 @@ E-posta : {{user.username}}
 Hesabınız ile ilgili işlemlere devam edebilmek için aşağıdaki linke tıklayarak hesabınızı aktif etmelisiniz.
 {{domain}}/accounts/active/done/{{activation_key}}
 
-***
-send_confirm_subject {{ site.name }} {{ site.year }}
+subject:  {{ site.name }} {{ site.year }}
+
 *** 
 send_reset_password_key 
 *** 
