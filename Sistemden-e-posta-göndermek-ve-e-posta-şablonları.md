@@ -4,7 +4,9 @@ Sistemden gönderilen e-postalar: E-mail template'i admin arayüzünden eklenebi
 İşlemlere göre e-postanın içerikleri:
 
 *** 
-send_activation_key ***(signals.py)
+send_activation_key 
+***
+(signals.py)
 ***
 Merhaba {{user.first_name}} {{user.last_name}},
 
