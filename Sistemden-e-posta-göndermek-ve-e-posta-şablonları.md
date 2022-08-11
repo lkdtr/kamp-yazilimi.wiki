@@ -21,7 +21,10 @@ send_confirm_subject
 
 {{ site.name }} {{ site.year }}
 
-*** send_reset_password_key *** Merhaba {{user.first_name}} {{user.last_name}},
+*** 
+send_reset_password_key 
+*** 
+Merhaba {{user.first_name}} {{user.last_name}},
 
 Akademik Bilisim kayit sisteminde hesabınızın parolasını sıfırlamak için aşağıdaki bağlantıyı kullanabilirsiniz.
 
@@ -29,7 +32,10 @@ Akademik Bilisim kayit sisteminde hesabınızın parolasını sıfırlamak için
 
 subject: {{ site.name }} {{ site.year }} Parola Sıfırlama
 
-*** preference_saved *** (training.tutils.py) Merhaba
+*** 
+preference_saved 
+*** 
+(training.tutils.py) Merhaba
 
 Tercihleriniz başarıyla alınmıştır.
 Kurs tercihleriniz:
