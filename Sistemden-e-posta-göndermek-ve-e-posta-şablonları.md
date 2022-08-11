@@ -1,9 +1,10 @@
+Sistemden gönderilen e-postalar: E-mail template'i admin arayüzünden eklenebilir ve şu bileşenlerden oluşur: operation_name: hangi islemden sonra gönderilecek ise o işlemin ismi. Bu isimler sabittir. Şunlardan biri olmalı: send_activation_key: kullanıcı sisteme ilk kayıt olduğunda gönderilen aktivasyon maili send_reset_password_key: parola sıfırlama adımında anahtarın gönderildiği mail, preference_saved: tercihler kaydedildiğinde gönderilen e-posta inform_trainers_about_changes: bir kullanıcı öncelikli bir tercihine seçilirse ve daha önceden daha az öncelikli bir kursa seçilmişse bu kursun eğitmenlerine gönderilen bilgilendirme maili inform_about_changes: bir kursta bir eğitmen değişiklik yaptıysa diğer eğitmenlere gönderilecek mail subject: mailin konusu body_html: django template dilinde olmalı aşağıda örnekleri var. site: e-postanın kullanılacaği etkinlik Aşağıdaki örnek içeriklere göre bu şablonlar db'de oluşturulmalı
 
-*** Sistemden gönderilen e-postalar: E-mail template'i admin arayüzünden eklenebilir ve şu bileşenlerden oluşur: operation_name: hangi islemden sonra gönderilecek ise o işlemin ismi. Bu isimler sabittir. Şunlardan biri olmalı: send_activation_key: kullanıcı sisteme ilk kayıt olduğunda gönderilen aktivasyon maili send_reset_password_key: parola sıfırlama adımında anahtarın gönderildiği mail, preference_saved: tercihler kaydedildiğinde gönderilen e-posta inform_trainers_about_changes: bir kullanıcı öncelikli bir tercihine seçilirse ve daha önceden daha az öncelikli bir kursa seçilmişse bu kursun eğitmenlerine gönderilen bilgilendirme maili inform_about_changes: bir kursta bir eğitmen değişiklik yaptıysa diğer eğitmenlere gönderilecek mail subject: mailin konusu body_html: django template dilinde olmalı aşağıda örnekleri var. site: e-postanın kullanılacaği etkinlik Aşağıdaki örnek içeriklere göre bu şablonlar db'de oluşturulmalı
+*** 
+İşlemlere göre e-postanın içerikleri:
 
-*** İşlemlere göre e-postanın içerikleri:
-
-*** send_activation_key ***(signals.py)
+*** 
+send_activation_key ***(signals.py)
 ***
 Merhaba {{user.first_name}} {{user.last_name}},
 
@@ -46,7 +47,10 @@ Kurs tercihleriniz:
 
 subject: {{ site.name }} {{ site.year }} - Kurs Tercihi
 
-*** inform_trainers_about_changes *** (training.tutils.py) to: data['course'].trainer.all().values_list('user__username', flat=True) Merhaba,
+*** 
+inform_trainers_about_changes 
+*** 
+(training.tutils.py) to: data['course'].trainer.all().values_list('user__username', flat=True) Merhaba,
 
 {{ changedpref.course.no }} numaralı {{ changedpref.course.name }} kursunuza kabul ettiğiniz {{ changedpref.trainess.user }} kullanıcısı
 {{ approvedpref.preference_order }}. tercihi olan {{ approvedpref.course.name }} kursuna kabul edilmiştir.
@@ -57,7 +61,9 @@ Yapılan değişiklikleri görmek için https://{{ site.url }}/egitim/controlpan
 
 Subject: {{ site.name }} {{ site.year }} - Güncelleme Bilgilendirmesi
 
-*** inform_about_changes ***
+*** 
+inform_about_changes 
+***
 
 Merhaba,
 
@@ -74,7 +80,11 @@ Yapılan değişiklikleri görmek için https://{{ site.url }}/egitim/controlpan
 
 Subject: {{ site.name }} {{ site.year }} - Güncelleme Bilgilendirmesi
 
-*** notice_for_canceled_prefs *** training.views.py
+*** 
+notice_for_canceled_prefs 
+*** 
+
+training.views.py
 
 Merhaba,
 
@@ -86,7 +96,9 @@ Tercih Sırası: {{trainess_course_record.preference_order}}
 
 subject: {{ site.name }} {{ site.year }} - Kurs Tercih İptal Bilgilendirmesi
 
-*** send_consent_email ***
+*** 
+send_consent_email 
+***
 
 Merhaba,
 
@@ -95,7 +107,9 @@ kursuna başvurunuz kabul edilmiştir.
 
 subject: {{ site.name }} {{ site.year }} - Kabul Edilen Tercihiniz
 
-*** not_approved_trainess_after_approval_period_ends ***
+*** 
+not_approved_trainess_after_approval_period_ends 
+***
 
 Merhaba,
 
@@ -107,7 +121,9 @@ Bilginize,
 
 subject: {{ site.name }} {{ site.year }} - Tercihleriniz Hakkında
 
-*** not_approved_trainess_eventstardate ***
+*** 
+not_approved_trainess_eventstardate 
+***
 
 Merhaba,
 
@@ -115,7 +131,10 @@ Başvurularınız kabul edilmemiştir. Bir sonraki etkinlikte görüşmek dileğ
 
 subject: {{ site.name }} {{ site.year }} - Tercihleriniz Hakkında
 
-*** notice_for_pref_changes *** training.views.py
+*** 
+notice_for_pref_changes 
+*** 
+training.views.py
 
 Merhaba,
 
